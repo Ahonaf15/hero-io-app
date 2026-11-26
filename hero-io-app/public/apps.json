@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "title": "FocusFlow Timer",
+    "companyName": "HeroLabs Studio",
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1250000,
+    "ratingAvg": 4.8,
+    "reviews": 14200,
+    "description": "FocusFlow Timer helps students and developers stay in deep work with customizable Pomodoro intervals, ambient soundscapes, and daily streak analytics.",
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 320 },
+      { "name": "3 star", "count": 890 },
+      { "name": "4 star", "count": 3180 },
+      { "name": "5 star", "count": 9600 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "CodeSnip Vault",
+    "companyName": "DevCraft Inc.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80",
+    "downloads": 890000,
+    "ratingAvg": 4.7,
+    "reviews": 9650,
+    "description": "Save, tag, and organize reusable JavaScript, React, C, and SQL snippets with instant search and clean syntax highlighting.",
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 720 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 6100 }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "PocketBudget BD",
+    "companyName": "FinPulse Tech",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80",
+    "downloads": 2140000,
+    "ratingAvg": 4.9,
+    "reviews": 25400,
+    "description": "Track daily expenses, monthly savings goals, and recurring bills effortlessly with clear visual summaries and smart budget alerts.",
+    "ratings": [
+      { "name": "1 star", "count": 240 },
+      { "name": "2 star", "count": 310 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 20000 }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "NoteSpark Canvas",
+    "companyName": "BrightMind Apps",
+    "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80",
+    "downloads": 640000,
+    "ratingAvg": 4.5,
+    "reviews": 6120,
+    "description": "Combine quick lecture notes, checklists, and idea boards in one distraction-free workspace that syncs smoothly across your sessions.",
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 290 },
+      { "name": "3 star", "count": 640 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 3300 }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "TaskPulse Kanban",
+    "companyName": "SprintWorks",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1520000,
+    "ratingAvg": 4.6,
+    "reviews": 11800,
+    "description": "Plan sprints, track personal milestones, and organize daily priorities using clean board columns and deadline reminders.",
+    "ratings": [
+      { "name": "1 star", "count": 270 },
+      { "name": "2 star", "count": 380 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 7300 }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "PixelCraft Palette",
+    "companyName": "UIForge Studio",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80",
+    "downloads": 475000,
+    "ratingAvg": 4.8,
+    "reviews": 5340,
+    "description": "Generate harmonious color palettes, check contrast ratios, and copy HEX or Tailwind-ready shades for modern web interfaces.",
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 3700 }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "HabitLoop Daily",
+    "companyName": "Vitality Labs",
+    "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=600&q=80",
+    "downloads": 980000,
+    "ratingAvg": 4.7,
+    "reviews": 8490,
+    "description": "Build consistent study, reading, and wellness habits with simple daily check-ins and motivating completion streaks.",
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 590 },
+      { "name": "4 star", "count": 2050 },
+      { "name": "5 star", "count": 5500 }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "CloudSync Docs",
+    "companyName": "NexaCloud Systems",
+    "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1780000,
+    "ratingAvg": 4.6,
+    "reviews": 13100,
+    "description": "Keep study guides, project specs, and personal drafts neatly structured and accessible anytime from your browser.",
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 1070 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 8100 }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "AlgoFlash Cards",
+    "companyName": "PrepStack Edu",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80",
+    "downloads": 530000,
+    "ratingAvg": 4.9,
+    "reviews": 6780,
+    "description": "Master data structures, algorithms, and exam formulas faster with spaced-repetition flashcards and quick topic quizzes.",
+    "ratings": [
+      { "name": "1 star", "count": 65 },
+      { "name": "2 star", "count": 95 },
+      { "name": "3 star", "count": 270 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 5400 }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "SnapAPI Tester",
+    "companyName": "DevCraft Inc.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "downloads": 410000,
+    "ratingAvg": 4.7,
+    "reviews": 4190,
+    "description": "Inspect JSON responses, test endpoints, and verify status codes quickly while building frontend and full-stack apps.",
+    "ratings": [
+      { "name": "1 star", "count": 75 },
+      { "name": "2 star", "count": 105 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 2700 }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "TimeBlock Planner",
+    "companyName": "HeroLabs Studio",
+    "image": "https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1120000,
+    "ratingAvg": 4.6,
+    "reviews": 8920,
+    "description": "Turn your to-do list into realistic hourly blocks for classes, coding practice, and rest without overbooking your day.",
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 770 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 5200 }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "MarkdownPad Pro",
+    "companyName": "TextFlow Labs",
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80",
+    "downloads": 360000,
+    "ratingAvg": 4.8,
+    "reviews": 3840,
+    "description": "Write README files, blog drafts, and technical documentation with live split preview and clean export options.",
+    "ratings": [
+      { "name": "1 star", "count": 55 },
+      { "name": "2 star", "count": 85 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 850 },
+      { "name": "5 star", "count": 2600 }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "SplitBill Easy",
+    "companyName": "FinPulse Tech",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1430000,
+    "ratingAvg": 4.7,
+    "reviews": 10650,
+    "description": "Divide group meals, travel expenses, and shared bills fairly among friends and calculate who settles what in seconds.",
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 290 },
+      { "name": "3 star", "count": 750 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 6700 }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "VocabBoost Daily",
+    "companyName": "BrightMind Apps",
+    "image": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80",
+    "downloads": 790000,
+    "ratingAvg": 4.6,
+    "reviews": 7120,
+    "description": "Expand your English vocabulary with contextual examples, pronunciation practice, and quick five-minute daily reviews.",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 650 },
+      { "name": "4 star", "count": 1900 },
+      { "name": "5 star", "count": 4200 }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "GitCommit Helper",
+    "companyName": "DevCraft Inc.",
+    "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=600&q=80",
+    "downloads": 585000,
+    "ratingAvg": 4.8,
+    "reviews": 5930,
+    "description": "Craft clear conventional commit messages, changelog entries, and pull request summaries for smoother team collaboration.",
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 330 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 4100 }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "MedRemind Care",
+    "companyName": "Vitality Labs",
+    "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=600&q=80",
+    "downloads": 920000,
+    "ratingAvg": 4.9,
+    "reviews": 8740,
+    "description": "Set gentle dose reminders, refill alerts, and simple health logs so important routines are never missed.",
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 1400 },
+      { "name": "5 star", "count": 6800 }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "TripRoute Map",
+    "companyName": "Wayfinder Co.",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=80",
+    "downloads": 1340000,
+    "ratingAvg": 4.5,
+    "reviews": 9410,
+    "description": "Organize weekend getaways, packing checklists, and stop lists in one clean travel itinerary planner.",
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 390 },
+      { "name": "3 star", "count": 940 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 5200 }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "FontPair Studio",
+    "companyName": "UIForge Studio",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80",
+    "downloads": 310000,
+    "ratingAvg": 4.7,
+    "reviews": 3290,
+    "description": "Preview heading and body typography pairings with live scale ratios and copy-ready CSS font stacks.",
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 750 },
+      { "name": "5 star", "count": 2200 }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "StudySprint Log",
+    "companyName": "PrepStack Edu",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80",
+    "downloads": 695000,
+    "ratingAvg": 4.8,
+    "reviews": 6480,
+    "description": "Log subject-wise study hours, track lab and assignment deadlines, and stay prepared ahead of semester exams.",
+    "ratings": [
+      { "name": "1 star", "count": 85 },
+      { "name": "2 star", "count": 125 },
+      { "name": "3 star", "count": 370 },
+      { "name": "4 star", "count": 1400 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "RegexLab Visual",
+    "companyName": "DevCraft Inc.",
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80",
+    "downloads": 285000,
+    "ratingAvg": 4.6,
+    "reviews": 2970,
+    "description": "Test regular expressions against sample strings in real time with clear match highlights and capture group breakdowns.",
+    "ratings": [
+      { "name": "1 star", "count": 65 },
+      { "name": "2 star", "count": 95 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 750 },
+      { "name": "5 star", "count": 1800 }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "InvoiceSnap Lite",
+    "companyName": "FinPulse Tech",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80",
+    "downloads": 540000,
+    "ratingAvg": 4.7,
+    "reviews": 4860,
+    "description": "Create clean freelance invoices, itemize work hours, and keep payment statuses organized without spreadsheet clutter.",
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3100 }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "CalmBreath Guide",
+    "companyName": "Vitality Labs",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80",
+    "downloads": 860000,
+    "ratingAvg": 4.8,
+    "reviews": 7590,
+    "description": "Ease exam stress and screen fatigue with guided breathing patterns, calm timers, and quiet wind-down sessions.",
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 5200 }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "BookmarkShelf",
+    "companyName": "NexaCloud Systems",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80",
+    "downloads": 430000,
+    "ratingAvg": 4.6,
+    "reviews": 4120,
+    "description": "Curate tutorials, articles, and reference links into clean collections so useful resources never get lost in tabs.",
+    "ratings": [
+      { "name": "1 star", "count": 85 },
+      { "name": "2 star", "count": 125 },
+      { "name": "3 star", "count": 360 },
+      { "name": "4 star", "count": 1050 },
+      { "name": "5 star", "count": 2500 }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "QuizDeck Maker",
+    "companyName": "PrepStack Edu",
+    "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=600&q=80",
+    "downloads": 615000,
+    "ratingAvg": 4.7,
+    "reviews": 5580,
+    "description": "Build custom multiple-choice practice sets for revision, track accuracy per topic, and review missed questions quickly.",
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 1400 },
+      { "name": "5 star", "count": 3500 }
+    ]
+  }
+]
